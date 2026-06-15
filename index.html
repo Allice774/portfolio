@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allice | AI & Data Science Student Portfolio</title>
+    <meta name="description" content="Portfolio of Allice, a B.Tech Artificial Intelligence & Data Science student in Bangalore, India. Showcasing machine learning models, data analytics dashboards, and web development projects.">
+    <meta name="keywords" content="Allice, AI student, Data Science student, B.Tech, Bangalore, Portfolio, Machine Learning, Python, PyTorch">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home" id="navbarBrandLink">
+                Allice<span class="logo-accent">✨</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" id="navbarCollapseToggler">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" id="navLinkHome">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" id="navLinkAbout">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills" id="navLinkSkills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects" id="navLinkProjects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timeline" id="navLinkTimeline">Timeline</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" id="navLinkContact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container position-relative">
+            <!-- Background floral overlays -->
+            <div class="decor-sparkle-bg d-none d-md-block">✨</div>
+            <div class="row min-vh-100 align-items-center py-5">
+                <div class="col-lg-6 hero-text-container order-2 order-lg-1">
+                    <span class="badge bg-soft-pink mb-3 coquette-badge" id="heroWelcomeBadge">Curating code & aesthetics</span>
+                    <h1 class="display-3 fw-bold mb-3 hero-title" id="mainHeroTitle">
+                        Hi, I'm <span class="serif-text pink-highlight">Allice</span>
+                    </h1>
+                    <h2 class="h3 fw-medium mb-4 subtitle-text" id="typingSubtitle">
+                        B.Tech AI & Data Science Student
+                    </h2>
+                    <p class="lead mb-4 text-muted" id="heroSummaryText">
+                        A passionate tech enthusiast engineering intelligent solutions. Specializing in Deep Learning, Predictive Analytics, and full-stack integration, based in the technology hub of India: Bangalore.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3" id="heroActionBtns">
+                        <a href="#projects" class="btn btn-chic btn-primary-chic px-4 py-2" id="heroBtnProjects">Explore Projects</a>
+                        <a href="#contact" class="btn btn-chic btn-outline-chic px-4 py-2" id="heroBtnContact">Let's Connect</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-flex justify-content-center order-1 order-lg-2 mb-5 mb-lg-0">
+                    <div class="avatar-container-outer" id="heroAvatarWrapper">
+                        <!-- Floating elements around the avatar -->
+                        <div class="floating-decor fd-flower-1 animate-float-slow">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 8.5C12 5.5 10 4 8.5 5.5C7 7 8.5 9.5 12 10.5C15.5 9.5 17 7 15.5 5.5C14 4 12 5.5 12 8.5Z" fill="#F9C5CD"/><path d="M9.5 12C6.5 12 5 14 6.5 15.5C8 17 10.5 15.5 11.5 12C10.5 8.5 8 7 6.5 8.5C5 10 6.5 12 9.5 12Z" fill="#F9C5CD"/><path d="M12 15.5C12 18.5 14 20 15.5 18.5C17 17 15.5 14.5 12 13.5C8.5 14.5 7 17 8.5 18.5C10 20 12 18.5 12 15.5Z" fill="#F9C5CD"/><path d="M14.5 12C17.5 12 19 10 17.5 8.5C16 7 13.5 8.5 12.5 12C13.5 15.5 16 17 17.5 15.5C19 14 17.5 12 14.5 12Z" fill="#F9C5CD"/><circle cx="12" cy="12" r="2.5" fill="#FFF2F4" stroke="#B56576" stroke-width="0.5"/></svg>
+                        </div>
+                        <div class="floating-decor fd-sparkle-1 animate-sparkle-blink">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C12 7.5 7.5 12 2 12C7.5 12 12 16.5 12 22C12 16.5 16.5 12 22 12C16.5 12 12 7.5 12 2Z" fill="#DFCEB9"/></svg>
+                        </div>
+                        <div class="floating-decor fd-sparkle-2 animate-sparkle-blink" style="animation-delay: 1s;">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C12 7.5 7.5 12 2 12C7.5 12 12 16.5 12 22C12 16.5 16.5 12 22 12C16.5 12 12 7.5 12 2Z" fill="#F9C5CD"/></svg>
+                        </div>
+                        <div class="floating-decor fd-bow-1 animate-float-slow" style="animation-delay: 0.5s;">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 12 C9 7, 5 7, 5 10 C5 13, 9 12, 12 12 Z" fill="#F9C5CD" stroke="#B56576" stroke-width="0.8"/><path d="M12 12 C15 7, 19 7, 19 10 C19 13, 15 12, 12 12 Z" fill="#F9C5CD" stroke="#B56576" stroke-width="0.8"/><path d="M12 12 C11 15, 8 20, 6 21 C8 20, 11 16, 12 12 Z" fill="#F9C5CD" stroke="#B56576" stroke-width="0.8"/><path d="M12 12 C13 15, 16 20, 18 21 C16 20, 13 16, 12 12 Z" fill="#F9C5CD" stroke="#B56576" stroke-width="0.8"/><circle cx="12" cy="12" r="1.5" fill="#E5989B" stroke="#B56576" stroke-width="0.8"/></svg>
+                        </div>
+                        <div class="avatar-ring-outer"></div>
+                        <div class="avatar-ring-inner"></div>
+                        <img src="assets/profile_avatar.png" alt="Allice - AI & Data Science Avatar" class="img-fluid hero-avatar" id="heroAvatarImage">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding position-relative">
+        <div class="decor-flower-bg d-none d-md-block">✿</div>
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title inline-block serif-text" id="aboutSectionTitle">About Me <span class="accent-sparkle">❀</span></h2>
+                <p class="text-muted" id="aboutSubtitle">My background, aspirations, and academic foundation</p>
+            </div>
+            
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="glass-card p-4 text-center about-stats-card" id="aboutHighlightCard">
+                        <div class="about-icon-wrapper mb-3">
+                            <i class="fas fa-graduation-cap fa-2x" id="aboutGradIcon"></i>
+                        </div>
+                        <h3 class="h4 serif-text text-dark-chic" id="aboutGradTitle">B.Tech Student</h3>
+                        <p class="text-accent mb-3" id="aboutMajor">Artificial Intelligence & Data Science</p>
+                        <p class="text-muted" id="aboutLocation"><i class="fas fa-map-marker-alt me-2 text-rose-soft"></i>Bangalore, India</p>
+                        <div class="divider-chic my-3"></div>
+                        <div class="row text-center mt-3 g-2">
+                            <div class="col-6">
+                                <h4 class="fw-bold mb-0 text-glow-rose" id="statProjectsCount">12+</h4>
+                                <small class="text-muted">Projects Completed</small>
+                            </div>
+                            <div class="col-6">
+                                <h4 class="fw-bold mb-0 text-glow-rose" id="statCgpaVal">9.2</h4>
+                                <small class="text-muted">Current CGPA</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="about-info-text" id="aboutTextDetails">
+                        <h3 class="mb-3 serif-text text-dark-chic" id="aboutDetailsHeader">Engineering the Future of Intelligence</h3>
+                        <p class="text-muted leading-relaxed">
+                            I am currently pursuing a Bachelor of Technology in Artificial Intelligence and Data Science in Bangalore. Living in the technology hub of India provides me with continuous inspiration and access to cutting-edge technical innovation.
+                        </p>
+                        <p class="text-muted leading-relaxed">
+                            My studies focus on translating mathematical concepts into efficient machine learning algorithms. I am fascinated by Neural Networks, Natural Language Processing, and how big data can be transformed into actionable business intelligence.
+                        </p>
+                        <p class="text-muted leading-relaxed">
+                            I combine academic rigorousness with creative application development, ensuring that state-of-the-art backend models are paired with clean, accessible interfaces.
+                        </p>
+                        <div class="row mt-4 g-3">
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="bullet-flower text-rose-soft" id="aboutCheck1">✿</span>
+                                    <span class="text-muted">Predictive Modeling & Stats</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="bullet-flower text-rose-soft" id="aboutCheck2">✿</span>
+                                    <span class="text-muted">Neural Architecture Design</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="bullet-flower text-rose-soft" id="aboutCheck3">✿</span>
+                                    <span class="text-muted">Data Cleansing & ETL</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="bullet-flower text-rose-soft" id="aboutCheck4">✿</span>
+                                    <span class="text-muted">Interactive Data Visualization</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding py-5 position-relative">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title inline-block serif-text" id="skillsSectionTitle">My Skillset <span class="accent-sparkle">❀</span></h2>
+                <p class="text-muted" id="skillsSubtitle">Technologies and frameworks I work with</p>
+            </div>
+
+            <!-- Skill categories selector -->
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-5" id="skillCategorySelector">
+                <button class="btn btn-chic btn-outline-chic active" data-filter="all" id="skillFilterAll">All Skills</button>
+                <button class="btn btn-chic btn-outline-chic" data-filter="languages" id="skillFilterLang">Languages</button>
+                <button class="btn btn-chic btn-outline-chic" data-filter="ai-ml" id="skillFilterAi">AI & Deep Learning</button>
+                <button class="btn btn-chic btn-outline-chic" data-filter="data" id="skillFilterData">Data Science & Analytics</button>
+                <button class="btn btn-chic btn-outline-chic" data-filter="web-tools" id="skillFilterWeb">Web & Dev Tools</button>
+            </div>
+
+            <div class="row g-4 justify-content-center" id="skillsGrid">
+                <!-- Skill 1: Python -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="languages" id="skillCardPython">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fab fa-python fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNamePython">Python</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Expert</span>
+                    </div>
+                </div>
+
+                <!-- Skill 2: PyTorch -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="ai-ml" id="skillCardPyTorch">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fas fa-fire fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNamePyTorch">PyTorch</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Advanced</span>
+                    </div>
+                </div>
+
+                <!-- Skill 3: SQL -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="languages" id="skillCardSql">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fas fa-database fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNameSql">SQL</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Advanced</span>
+                    </div>
+                </div>
+
+                <!-- Skill 4: TensorFlow -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="ai-ml" id="skillCardTensorFlow">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fas fa-brain fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNameTensorFlow">TensorFlow</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Intermediate</span>
+                    </div>
+                </div>
+
+                <!-- Skill 5: Pandas & NumPy -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="data" id="skillCardPandas">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fas fa-chart-line fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNamePandas">Pandas & NumPy</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Expert</span>
+                    </div>
+                </div>
+
+                <!-- Skill 6: C++ -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="languages" id="skillCardCpp">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fas fa-code fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNameCpp">C++</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Intermediate</span>
+                    </div>
+                </div>
+
+                <!-- Skill 7: PowerBI & Tableau -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="data" id="skillCardTableau">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fas fa-chart-pie fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNameTableau">Data Viz</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Advanced</span>
+                    </div>
+                </div>
+
+                <!-- Skill 8: Git & Web Dev -->
+                <div class="col-6 col-md-4 col-lg-3 skill-card-wrapper" data-category="web-tools" id="skillCardGitWeb">
+                    <div class="glass-card skill-card text-center">
+                        <div class="skill-icon-wrapper mb-3 text-rose-soft">
+                            <i class="fab fa-git-alt fa-2x skill-icon"></i>
+                        </div>
+                        <h4 class="h5 serif-text text-dark-chic" id="skillNameGit">Git & Frontend</h4>
+                        <span class="skill-badge-tag mt-2 d-inline-block">Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding position-relative">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title inline-block serif-text" id="projectsSectionTitle">Selected Projects <span class="accent-sparkle">❀</span></h2>
+                <p class="text-muted" id="projectsSubtitle">Translating core AI principles and datasets into functional models</p>
+            </div>
+
+            <!-- Project filters -->
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-5" id="projectCategoryFilter">
+                <button class="btn btn-chic btn-outline-chic active" data-filter="all" id="projFilterAll">All Projects</button>
+                <button class="btn btn-chic btn-outline-chic" data-filter="ai" id="projFilterAi">Artificial Intelligence</button>
+                <button class="btn btn-chic btn-outline-chic" data-filter="data" id="projFilterData">Data Science</button>
+            </div>
+
+            <div class="row g-4" id="projectsGrid">
+                <!-- Project 1: Bangalore Traffic Predictor -->
+                <div class="col-md-6 col-lg-4 project-card-wrapper" data-category="data" id="projCardTraffic">
+                    <div class="glass-card project-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="project-img-container">
+                                <div class="project-gradient-bg bg-traffic"></div>
+                                <i class="fas fa-car-side fa-3x center-absolute text-rose-soft"></i>
+                                <span class="badge project-tag" id="projTagTraffic">Data Science</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="h5 serif-text text-dark-chic fw-bold mb-2" id="projTitleTraffic">Traffic Congestion Predictor</h3>
+                                <p class="text-muted small">
+                                    Time-series analysis and forecasting of gridlock severity across prime junctions in Bangalore using LSTM models.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-sm btn-chic btn-primary-chic flex-grow-1" data-bs-toggle="modal" data-bs-target="#projectModal1" id="projDetailsBtnTraffic">View Details</button>
+                                <a href="https://github.com" target="_blank" class="btn btn-sm btn-chic btn-outline-chic" aria-label="GitHub Link for Traffic Predictor" id="projGitLinkTraffic"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Neural Net Visualizer -->
+                <div class="col-md-6 col-lg-4 project-card-wrapper" data-category="ai" id="projCardNetViz">
+                    <div class="glass-card project-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="project-img-container">
+                                <div class="project-gradient-bg bg-neural"></div>
+                                <i class="fas fa-network-wired fa-3x center-absolute text-rose-soft"></i>
+                                <span class="badge project-tag" id="projTagNetViz">AI / Deep Learning</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="h5 serif-text text-dark-chic fw-bold mb-2" id="projTitleNetViz">Interactive Neural Net Builder</h3>
+                                <p class="text-muted small">
+                                    An interactive web application enabling custom neural network layout design, forward feed visualizing, and parameter training in real time.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-sm btn-chic btn-primary-chic flex-grow-1" data-bs-toggle="modal" data-bs-target="#projectModal2" id="projDetailsBtnNetViz">View Details</button>
+                                <a href="https://github.com" target="_blank" class="btn btn-sm btn-chic btn-outline-chic" aria-label="GitHub Link for Neural Net Visualizer" id="projGitLinkNetViz"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Automated Medical Diagnosis -->
+                <div class="col-md-6 col-lg-4 project-card-wrapper" data-category="ai" id="projCardMedical">
+                    <div class="glass-card project-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="project-img-container">
+                                <div class="project-gradient-bg bg-medical"></div>
+                                <i class="fas fa-notes-medical fa-3x center-absolute text-rose-soft"></i>
+                                <span class="badge project-tag" id="projTagMedical">AI / Computer Vision</span>
+                            </div>
+                            <div class="p-4">
+                                <h3 class="h5 serif-text text-dark-chic fw-bold mb-2" id="projTitleMedical">X-Ray Pathology Classifier</h3>
+                                <p class="text-muted small">
+                                    Computer vision implementation utilizing custom ResNet networks to classify multiple thoracic pathologies from chest radiographs.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-4 pt-0">
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-sm btn-chic btn-primary-chic flex-grow-1" data-bs-toggle="modal" data-bs-target="#projectModal3" id="projDetailsBtnMedical">View Details</button>
+                                <a href="https://github.com" target="_blank" class="btn btn-sm btn-chic btn-outline-chic" aria-label="GitHub Link for Medical Diagnosis" id="projGitLinkMedical"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Academics Timeline Section -->
+    <section id="timeline" class="section-padding py-5 position-relative">
+        <div class="decor-flower-bg d-none d-md-block" style="left: auto; right: 8%;">❀</div>
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title inline-block serif-text" id="timelineSectionTitle">Academic Timeline <span class="accent-sparkle">❀</span></h2>
+                <p class="text-muted" id="timelineSubtitle">My progress, certifications, and educational milestones</p>
+            </div>
+
+            <div class="timeline-container" id="timelineMainContainer">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item" id="timelineItemBtech">
+                    <div class="timeline-dot-flower">✿</div>
+                    <div class="glass-card timeline-content">
+                        <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                            <h3 class="h5 serif-text text-dark-chic fw-bold mb-0" id="timelineItemTitleBtech">B.Tech AI & Data Science</h3>
+                            <span class="badge bg-soft-pink text-rose" id="timelineItemDateBtech">2023 - Present</span>
+                        </div>
+                        <p class="text-accent mb-2" id="timelineInstitutionBtech">Leading Engineering College, Bangalore</p>
+                        <p class="text-muted small mb-0">
+                            Immersive engineering study focused on Statistics, Neural Networks, Database Administration, Algorithms, and Software Engineering. Active member of the AI & ML student club. Organized university-level datathons.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item" id="timelineItemDeeplearning">
+                    <div class="timeline-dot-flower">✿</div>
+                    <div class="glass-card timeline-content">
+                        <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                            <h3 class="h5 serif-text text-dark-chic fw-bold mb-0" id="timelineItemTitleDeeplearning">Deep Learning</h3>
+                            <span class="badge bg-soft-pink text-rose" id="timelineItemDateDeeplearning">2025</span>
+                        </div>
+                        <p class="text-accent mb-2" id="timelineInstitutionDeeplearning">Coursera (DeepLearning.AI)</p>
+                        <p class="text-muted small mb-0">
+                            Completed comprehensive 5-course training covering CNNs, RNNs, transformers, sequence modeling, and structuring machine learning projects practically.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item" id="timelineItemHackathon">
+                    <div class="timeline-dot-flower">✿</div>
+                    <div class="glass-card timeline-content">
+                        <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
+                            <h3 class="h5 serif-text text-dark-chic fw-bold mb-0" id="timelineItemTitleHackathon">HackFest Runner-up</h3>
+                            <span class="badge bg-soft-pink text-rose" id="timelineItemDateHackathon">2024</span>
+                        </div>
+                        <p class="text-accent mb-2" id="timelineInstitutionHackathon">City-wide Student Hackathon</p>
+                        <p class="text-muted small mb-0">
+                            Developed a predictive disaster management route-planning prototype using Dijkstra's dynamic graph calculation and historical flood dataset analysis. Secured 2nd place among 120 competing engineering teams.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding position-relative">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title inline-block serif-text" id="contactSectionTitle">Get In Touch <span class="accent-sparkle">❀</span></h2>
+                <p class="text-muted" id="contactSubtitle">Collaborate, ask questions, or hire me!</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="glass-card p-5" id="contactFormContainer">
+                        <form id="contactForm" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" class="form-control form-input" id="contactName" placeholder="John Doe" required>
+                                        <label for="contactName">Name</label>
+                                        <div class="invalid-feedback">Please enter your name.</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating mb-3">
+                                        <input type="email" class="form-control form-input" id="contactEmail" placeholder="name@example.com" required>
+                                        <label for="contactEmail">Email Address</label>
+                                        <div class="invalid-feedback">Please enter a valid email address.</div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" class="form-control form-input" id="contactSubject" placeholder="Subject" required>
+                                        <label for="contactSubject">Subject</label>
+                                        <div class="invalid-feedback">Please specify a subject.</div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating mb-3">
+                                        <textarea class="form-control form-input" id="contactMessage" placeholder="Your message..." style="height: 150px" required></textarea>
+                                        <label for="contactMessage">Message</label>
+                                        <div class="invalid-feedback">Please type a message.</div>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button class="btn btn-chic btn-primary-chic px-5 py-3 w-100 shadow-glow-rose" type="submit" id="contactSubmitBtn">
+                                        Send Message <i class="fas fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        
+                        <!-- Success Message Alert -->
+                        <div class="alert alert-success d-none mt-4 text-center border-0 py-3 glass-card" id="contactSuccessAlert" role="alert">
+                            <i class="fas fa-check-circle fa-2x text-rose-soft mb-2"></i>
+                            <h4 class="alert-heading fw-bold serif-text text-dark-chic">Message Transmitted!</h4>
+                            <p class="mb-0 small text-muted">Thank you, Allice will get back to you shortly.</p>
+                        </div>
+                    </div>
+
+                    <!-- Location & Socials -->
+                    <div class="text-center mt-5" id="contactDetailsAndSocials">
+                        <p class="text-muted"><i class="fas fa-envelope me-2 text-rose-soft"></i> allice.ai.student@gmail.com</p>
+                        <p class="text-muted"><i class="fas fa-location-dot me-2 text-rose-soft"></i> Bangalore, Karnataka, India</p>
+                        <div class="d-flex justify-content-center gap-3 mt-4" id="socialLinksGrid">
+                            <a href="https://github.com" target="_blank" class="social-icon-btn" aria-label="GitHub profile link" id="socialGit"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" class="social-icon-btn" aria-label="LinkedIn profile link" id="socialLinkedin"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://twitter.com" target="_blank" class="social-icon-btn" aria-label="Twitter profile link" id="socialTwitter"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 mt-5 position-relative">
+        <div class="container text-center">
+            <p class="mb-0 text-muted small" id="footerText">&copy; 2026 Allice. Made with <i class="fas fa-heart text-rose-soft animate-float-slow"></i> & code in Bangalore, India.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modals -->
+    <!-- Project 1 Modal -->
+    <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content glass-card border-0">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h2 class="modal-title h4 fw-bold serif-text text-dark-chic" id="projectModal1Label">Traffic Congestion Predictor</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" id="closeModal1"></button>
+                </div>
+                <div class="modal-body py-4">
+                    <div class="project-gradient-bg bg-traffic mb-4 modal-project-img d-flex align-items-center justify-content-center position-relative">
+                        <i class="fas fa-car-side fa-4x text-rose-soft"></i>
+                    </div>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mb-2">Project Overview</h3>
+                    <p class="text-muted leading-relaxed">
+                        Bangalore traffic is infamous for unpredictability. This project focuses on gathering traffic flow indices across Silk Board, Electronic City, and Outer Ring Road junctions and utilizing time-series forecasting to predict future bottlenecks.
+                    </p>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mt-4 mb-2">Key Highlights</h3>
+                    <ul>
+                        <li class="text-muted">Analyzed over 500,000 traffic pattern sensor recordings.</li>
+                        <li class="text-muted">Implemented an LSTM Recurrent Neural Network in PyTorch with a look-back window of 24 hours.</li>
+                        <li class="text-muted">Achieved 87.4% accuracy (RMSE of 0.08) in predicting peak congestion hours.</li>
+                        <li class="text-muted">Designed a dashboard using Python's Streamlit to map bottleneck hotspots overlayed with Google Maps API.</li>
+                    </ul>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mt-4 mb-2">Tech Stack</h3>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="skill-badge-tag">Python</span>
+                        <span class="skill-badge-tag">PyTorch</span>
+                        <span class="skill-badge-tag">Pandas</span>
+                        <span class="skill-badge-tag">Streamlit</span>
+                        <span class="skill-badge-tag">Scikit-learn</span>
+                    </div>
+                </div>
+                <div class="modal-footer border-top-0 pt-0">
+                    <a href="https://github.com" target="_blank" class="btn btn-chic btn-primary-chic px-4" id="modalLinkGit1">GitHub Repo <i class="fab fa-github ms-1"></i></a>
+                    <button type="button" class="btn btn-chic btn-outline-chic" data-bs-dismiss="modal" id="modalCloseBtn1">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project 2 Modal -->
+    <div class="modal fade" id="projectModal2" tabindex="-1" aria-labelledby="projectModal2Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content glass-card border-0">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h2 class="modal-title h4 fw-bold serif-text text-dark-chic" id="projectModal2Label">Interactive Neural Net Builder</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" id="closeModal2"></button>
+                </div>
+                <div class="modal-body py-4">
+                    <div class="project-gradient-bg bg-neural mb-4 modal-project-img d-flex align-items-center justify-content-center position-relative">
+                        <i class="fas fa-network-wired fa-4x text-rose-soft"></i>
+                    </div>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mb-2">Project Overview</h3>
+                    <p class="text-muted leading-relaxed">
+                        To demystify neural networks, this tool provides a visual canvas environment where users drag and drop nodes, define connection weights, select activation functions (ReLU, Sigmoid, Tanh), and witness visual backpropagation iterations in real time.
+                    </p>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mt-4 mb-2">Key Highlights</h3>
+                    <ul>
+                        <li class="text-muted">Built dynamic frontend canvas rendering for flexible architectures.</li>
+                        <li class="text-muted">Implemented raw Javascript feedforward and backpropagation calculus (no ML frameworks used in frontend for educational rendering).</li>
+                        <li class="text-muted">Real-time weight adjustment feedback shown with heat-mapped line colors.</li>
+                        <li class="text-muted">Supports binary classification problem datasets (XOR, circular clusters, spiral datasets) loaded instantly.</li>
+                    </ul>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mt-4 mb-2">Tech Stack</h3>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="skill-badge-tag">HTML5 Canvas</span>
+                        <span class="skill-badge-tag">CSS Variables</span>
+                        <span class="skill-badge-tag">Vanilla Javascript</span>
+                        <span class="skill-badge-tag">Math.js</span>
+                    </div>
+                </div>
+                <div class="modal-footer border-top-0 pt-0">
+                    <a href="https://github.com" target="_blank" class="btn btn-chic btn-primary-chic px-4" id="modalLinkGit2">GitHub Repo <i class="fab fa-github ms-1"></i></a>
+                    <button type="button" class="btn btn-chic btn-outline-chic" data-bs-dismiss="modal" id="modalCloseBtn2">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project 3 Modal -->
+    <div class="modal fade" id="projectModal3" tabindex="-1" aria-labelledby="projectModal3Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content glass-card border-0">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h2 class="modal-title h4 fw-bold serif-text text-dark-chic" id="projectModal3Label">X-Ray Pathology Classifier</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" id="closeModal3"></button>
+                </div>
+                <div class="modal-body py-4">
+                    <div class="project-gradient-bg bg-medical mb-4 modal-project-img d-flex align-items-center justify-content-center position-relative">
+                        <i class="fas fa-notes-medical fa-4x text-rose-soft"></i>
+                    </div>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mb-2">Project Overview</h3>
+                    <p class="text-muted leading-relaxed">
+                        Medical diagnostic support is an important AI frontier. This deep learning project is trained on the NIH Chest X-ray dataset, mapping radiograph pixels to clinical predictions of multi-label thoracic disease indicators.
+                    </p>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mt-4 mb-2">Key Highlights</h3>
+                    <ul>
+                        <li class="text-muted">Utilized transfer learning on pre-trained ResNet-50 and DenseNet-121 architectures.</li>
+                        <li class="text-muted">Handled highly imbalanced classes with weighted binary cross-entropy loss functions.</li>
+                        <li class="text-muted">Generated Grad-CAM saliency heatmaps highlighting the exact spatial regions influencing the model's pathology score.</li>
+                        <li class="text-muted">Achieved ROC-AUC scores exceeding 0.82 across 11 diagnostic conditions.</li>
+                    </ul>
+                    <h3 class="h5 serif-text text-dark-chic fw-bold mt-4 mb-2">Tech Stack</h3>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="skill-badge-tag">Python</span>
+                        <span class="skill-badge-tag">PyTorch</span>
+                        <span class="skill-badge-tag">TensorBoard</span>
+                        <span class="skill-badge-tag">OpenCV</span>
+                        <span class="skill-badge-tag">NumPy</span>
+                    </div>
+                </div>
+                <div class="modal-footer border-top-0 pt-0">
+                    <a href="https://github.com" target="_blank" class="btn btn-chic btn-primary-chic px-4" id="modalLinkGit3">GitHub Repo <i class="fab fa-github ms-1"></i></a>
+                    <button type="button" class="btn btn-chic btn-outline-chic" data-bs-dismiss="modal" id="modalCloseBtn3">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS (with Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
